@@ -37,13 +37,13 @@ export const PRICING_TIER_LIMITS = {
     },
   },
   enterprise: {
-    fixedSeats: 33,
+    fixedSeats: 108,
     packagePrice: 8999, // Fixed package price (not per seat)
     userLimits: {
       superadmin: 1,
       admin: 2,
       backoffice: 5,
-      connector: 25,
+      connector: 100,
     },
     isCustomizable: true,
     addonPricing: {

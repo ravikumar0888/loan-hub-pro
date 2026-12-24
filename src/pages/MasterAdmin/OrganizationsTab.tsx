@@ -152,8 +152,8 @@ export default function OrganizationsTab() {
       },
       enterprise: {
         name: 'Enterprise',
-        users: { superadmin: 1, admin: 2, backoffice: 5, connector: 25 },
-        totalSeats: 33,
+        users: { superadmin: 1, admin: 2, backoffice: 5, connector: 100 },
+        totalSeats: 108,
       },
       professional: {
         name: 'Professional',

@@ -74,7 +74,7 @@ The backend directory also has many one-off `.ts` scripts at its root (e.g. `che
 **Pricing Tiers** (`backend/src/config/constants.ts` → `PRICING_TIER_LIMITS`):
 - `starter`: ₹4,999 fixed package price, 14 seats (1 superadmin, 1 admin, 2 backoffice, 10 connector)
 - `professional`: ₹13,999 fixed package price, 66 seats (1 superadmin, 5 admin, 10 backoffice, 50 connector)
-- `enterprise`: ₹8,999 fixed package price, 33 seats (1 superadmin, 2 admin, 5 backoffice, 25 connector) — customizable with per-role addon pricing (₹100/connector, ₹200/backoffice, ₹500/admin)
+- `enterprise`: ₹8,999 fixed package price, 108 seats (1 superadmin, 2 admin, 5 backoffice, 100 connector) — customizable with per-role addon pricing (₹100/connector, ₹200/backoffice, ₹500/admin)
 
 Tiers are fixed-package (not strictly per-seat) — check `constants.ts` before assuming pricing math elsewhere in the code.
 

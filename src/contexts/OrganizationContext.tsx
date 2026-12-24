@@ -60,13 +60,13 @@ export const PRICING_PLANS: PricingPlan[] = [
     name: 'Enterprise',
     tier: 'enterprise',
     pricePerSeat: 8999, // Fixed package price (not per seat)
-    minSeats: 33,
-    maxSeats: 33,
+    minSeats: 108,
+    maxSeats: 108,
     features: [
       '1 Superadmin',
       '2 Admins',
       '5 Backoffice users',
-      '25 Connectors',
+      '100 Connectors',
       'Full platform access',
       'Dedicated support',
       'Custom integrations',
@@ -78,7 +78,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       superadmin: 1,
       admin: 2,
       backoffice: 5,
-      connector: 25,
+      connector: 100,
     },
     isCustomizable: true,
     addonPricing: {
