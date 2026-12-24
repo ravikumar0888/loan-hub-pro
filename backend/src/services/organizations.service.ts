@@ -241,7 +241,7 @@ export class OrganizationsService {
       const tierSeats: Record<string, number> = {
         starter: 14,      // Standard: 1 Superadmin + 1 Admin + 2 Backoffice + 10 Connector
         professional: 66, // Professional: 1 Superadmin + 5 Admin + 10 Backoffice + 50 Connector
-        enterprise: 33,   // Enterprise: 1 Superadmin + 2 Admin + 5 Backoffice + 25 Connector
+        enterprise: 108,  // Enterprise: 1 Superadmin + 2 Admin + 5 Backoffice + 100 Connector
       };
 
       const expectedSeats = tierSeats[tier];
